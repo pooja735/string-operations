@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Handling Operations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="brand">
+            <span class="logo">𝕊</span>
+            <h1>String Handling Operations</h1>
+        </div>
+        <p class="subtitle">Enter details and explore string utilities instantly</p>
+    </header>
+
+    <main class="container">
+        <section class="card input-card">
+            <h2 class="card-title">Input</h2>
+            <form id="stringForm" class="grid-form" onsubmit="event.preventDefault(); performStringOperations();">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" name="address" placeholder="Enter your address" required>
+                </div>
+                <div class="actions">
+                    <button type="submit" class="btn btn-primary">Run Operations</button>
+                    <button type="button" class="btn btn-ghost" onclick="clearResults()">Clear</button>
+                </div>
+            </form>
+        </section>
+
+        <section id="results" class="card results" style="display: none;">
+            <div class="results-header">
+                <h2 class="card-title">Results</h2>
+                <button type="button" class="btn btn-ghost sm" onclick="clearResults()">Hide</button>
+            </div>
+            <div id="resultContent" class="results-grid"></div>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <small>Built for quick exploration of common string methods</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
